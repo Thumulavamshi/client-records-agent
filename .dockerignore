@@ -1,0 +1,23 @@
+# Keep the build context small and keep client data out of the image.
+# The datasets are mounted read-only at run time, not copied in.
+data/
+examples/
+runs/
+tests/
+docs/
+.git/
+.github/
+.claude/
+*.pdf
+*.md
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.env

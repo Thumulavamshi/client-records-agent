@@ -1,0 +1,195 @@
+{
+ "meta": {
+  "synthetic": true,
+  "as_of": "2026-06-30",
+  "note": "Sample market data written for this project. Prices are monthly closes on the first of the month. ZETA is held by a client but deliberately not covered.",
+  "covered_symbols": [
+   "ACME",
+   "GLBX"
+  ]
+ },
+ "instruments": [
+  {
+   "symbol": "ACME",
+   "sector": "Technology",
+   "industry": "Software",
+   "currency": "USD",
+   "listed_on": "NASDAQ"
+  },
+  {
+   "symbol": "GLBX",
+   "sector": "Industrials",
+   "industry": "Logistics",
+   "currency": "USD",
+   "listed_on": "NYSE"
+  }
+ ],
+ "prices": {
+  "ACME": [
+   {
+    "date": "2025-01-01",
+    "close": "148.00"
+   },
+   {
+    "date": "2025-02-01",
+    "close": "149.25"
+   },
+   {
+    "date": "2025-03-01",
+    "close": "150.50"
+   },
+   {
+    "date": "2025-04-01",
+    "close": "151.75"
+   },
+   {
+    "date": "2025-05-01",
+    "close": "153.00"
+   },
+   {
+    "date": "2025-06-01",
+    "close": "154.25"
+   },
+   {
+    "date": "2025-07-01",
+    "close": "155.50"
+   },
+   {
+    "date": "2025-08-01",
+    "close": "156.75"
+   },
+   {
+    "date": "2025-09-01",
+    "close": "158.00"
+   },
+   {
+    "date": "2025-10-01",
+    "close": "159.25"
+   },
+   {
+    "date": "2025-11-01",
+    "close": "160.50"
+   },
+   {
+    "date": "2025-12-01",
+    "close": "161.75"
+   },
+   {
+    "date": "2026-01-01",
+    "close": "163.00"
+   },
+   {
+    "date": "2026-02-01",
+    "close": "164.25"
+   },
+   {
+    "date": "2026-03-01",
+    "close": "165.50"
+   },
+   {
+    "date": "2026-04-01",
+    "close": "166.75"
+   },
+   {
+    "date": "2026-05-01",
+    "close": "168.00"
+   },
+   {
+    "date": "2026-06-01",
+    "close": "169.25"
+   }
+  ],
+  "GLBX": [
+   {
+    "date": "2025-01-01",
+    "close": "40.00"
+   },
+   {
+    "date": "2025-02-01",
+    "close": "40.00"
+   },
+   {
+    "date": "2025-03-01",
+    "close": "40.00"
+   },
+   {
+    "date": "2025-04-01",
+    "close": "40.50"
+   },
+   {
+    "date": "2025-05-01",
+    "close": "39.75"
+   },
+   {
+    "date": "2025-06-01",
+    "close": "40.50"
+   },
+   {
+    "date": "2025-07-01",
+    "close": "39.50"
+   },
+   {
+    "date": "2025-08-01",
+    "close": "41.00"
+   },
+   {
+    "date": "2025-09-01",
+    "close": "39.50"
+   },
+   {
+    "date": "2025-10-01",
+    "close": "41.50"
+   },
+   {
+    "date": "2025-11-01",
+    "close": "39.25"
+   },
+   {
+    "date": "2025-12-01",
+    "close": "41.50"
+   },
+   {
+    "date": "2026-01-01",
+    "close": "39.00"
+   },
+   {
+    "date": "2026-02-01",
+    "close": "42.00"
+   },
+   {
+    "date": "2026-03-01",
+    "close": "39.00"
+   },
+   {
+    "date": "2026-04-01",
+    "close": "42.50"
+   },
+   {
+    "date": "2026-05-01",
+    "close": "38.75"
+   },
+   {
+    "date": "2026-06-01",
+    "close": "42.50"
+   }
+  ]
+ },
+ "news": [
+  {
+   "id": "news_0001",
+   "date": "2026-03-10",
+   "symbol": "ACME",
+   "source": "Sample Wire",
+   "headline": "Acme Corp reports higher subscription revenue",
+   "body": "Acme Corp said subscription revenue grew for a fourth quarter in a row."
+  },
+  {
+   "id": "news_0002",
+   "date": "2026-05-02",
+   "symbol": "GLBX",
+   "source": "Sample Wire",
+   "headline": "Globex Logistics opens a new regional hub",
+   "body": "Globex Logistics opened a distribution hub to shorten delivery times."
+  }
+ ]
+}

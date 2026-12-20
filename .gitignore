@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+myenv/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Run artefacts: transcripts, scorecards, telemetry
+runs/
+
+# Secrets and local environment
+.env
+*.log
+
+# Editors, OS, local agent tooling
+.claude/
+.idea/
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
+node_modules/
+
+# Local datasets (for example an evaluation kit pointed at by KIT_DIR) and any
+# provider config holding API keys must never be committed.
+data/
+*_config.json

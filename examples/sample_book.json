@@ -1,0 +1,317 @@
+{
+ "meta": {
+  "synthetic": true,
+  "note": "Sample data written for this project. Every name, number and identifier is made up. Transactions are the authoritative source for cash; the positions snapshot covers securities only, as at the stated date.",
+  "as_of": "2026-06-30",
+  "base_currency": "USD",
+  "funding_currency": "INR"
+ },
+ "clients": [
+  {
+   "id": "cli_0001",
+   "name": "John Smith",
+   "kyc": {
+    "id": "kyc_0001",
+    "pan": "ZZZPX1001Q",
+    "kyc_status": "verified",
+    "risk_profile": "moderate",
+    "date_of_birth": "1985-04-12",
+    "address": "14 Example Street, Pune",
+    "annual_income_band": "10-25 LPA",
+    "employment": {
+     "employer": "Northwind Plumbing",
+     "occupation": "Plumber"
+    },
+    "bank_account": {
+     "bank": "Example Bank",
+     "account_number": "99900011112222",
+     "ifsc": "EXMP0000001"
+    }
+   },
+   "accounts": [
+    {
+     "id": "acc_0001",
+     "opened": "2025-01-10",
+     "broker_ref": "SMP-0001",
+     "base_currency": "USD"
+    }
+   ],
+   "suitability_reviews": [
+    {
+     "id": "rev_0001",
+     "date": "2025-01-15",
+     "risk_profile": "moderate",
+     "reviewer": "suitability desk",
+     "target_allocation_pct": {
+      "ACME": "60.00",
+      "GLBX": "40.00"
+     },
+     "outcome": "recorded"
+    }
+   ],
+   "notes": [
+    {
+     "id": "note_0001",
+     "date": "2025-03-02",
+     "author": "relationship-ops",
+     "text": "Annual review call. Client asked when dividends are paid. No action items."
+    }
+   ],
+   "positions_snapshot": [
+    {
+     "id": "pos_00011",
+     "symbol": "ACME",
+     "quantity": "20",
+     "avg_cost_usd": "150.25",
+     "market_value_usd": "3385.00"
+    },
+    {
+     "id": "pos_00012",
+     "symbol": "GLBX",
+     "quantity": "40",
+     "avg_cost_usd": "40.10",
+     "market_value_usd": "1700.00"
+    }
+   ],
+   "transactions": [
+    {
+     "id": "txn_000101",
+     "date": "2025-01-10",
+     "type": "deposit",
+     "amount_inr": "835000.00",
+     "fx_rate": "83.5000",
+     "amount_usd": "10000.00",
+     "lrs_ref": "LRS25-000101"
+    },
+    {
+     "id": "txn_000102",
+     "date": "2025-01-20",
+     "type": "buy",
+     "symbol": "ACME",
+     "quantity": "20",
+     "price_usd": "150.00",
+     "gross_usd": "3000.00",
+     "fees_usd": "5.00",
+     "net_usd": "3005.00"
+    },
+    {
+     "id": "txn_000103",
+     "date": "2025-02-05",
+     "type": "buy",
+     "symbol": "GLBX",
+     "quantity": "50",
+     "price_usd": "40.00",
+     "gross_usd": "2000.00",
+     "fees_usd": "5.00",
+     "net_usd": "2005.00"
+    },
+    {
+     "id": "txn_000104",
+     "date": "2025-03-01",
+     "type": "fee",
+     "amount_usd": "2.99",
+     "description": "platform subscription fee"
+    },
+    {
+     "id": "txn_000105",
+     "date": "2025-04-15",
+     "type": "dividend",
+     "symbol": "ACME",
+     "gross_usd": "10.00",
+     "withholding_tax_usd": "2.50",
+     "net_usd": "7.50"
+    },
+    {
+     "id": "txn_000106",
+     "date": "2025-05-12",
+     "type": "sell",
+     "symbol": "GLBX",
+     "quantity": "10",
+     "price_usd": "45.00",
+     "gross_usd": "450.00",
+     "fees_usd": "2.00",
+     "net_usd": "448.00"
+    }
+   ]
+  },
+  {
+   "id": "cli_0002",
+   "name": "John Smith",
+   "kyc": {
+    "id": "kyc_0002",
+    "pan": "ZZZPX2002R",
+    "kyc_status": "verified",
+    "risk_profile": "aggressive",
+    "date_of_birth": "1972-11-03",
+    "address": "8 Sample Road, Hyderabad",
+    "annual_income_band": "25-50 LPA",
+    "employment": {
+     "employer": "Bright Smile Clinic",
+     "occupation": "Dentist"
+    },
+    "bank_account": {
+     "bank": "Example Bank",
+     "account_number": "99900033334444",
+     "ifsc": "EXMP0000002"
+    }
+   },
+   "accounts": [
+    {
+     "id": "acc_0002",
+     "opened": "2025-02-03",
+     "broker_ref": "SMP-0002",
+     "base_currency": "USD"
+    }
+   ],
+   "suitability_reviews": [
+    {
+     "id": "rev_0002",
+     "date": "2025-02-05",
+     "risk_profile": "aggressive",
+     "reviewer": "suitability desk",
+     "target_allocation_pct": {
+      "ACME": "70.00",
+      "ZETA": "30.00"
+     },
+     "outcome": "recorded"
+    }
+   ],
+   "notes": [
+    {
+     "id": "note_0002",
+     "date": "2025-07-01",
+     "author": "relationship-ops",
+     "text": "Client confirmed the June withdrawal went to the registered bank account."
+    }
+   ],
+   "positions_snapshot": [
+    {
+     "id": "pos_00021",
+     "symbol": "ACME",
+     "quantity": "100",
+     "avg_cost_usd": "140.12",
+     "market_value_usd": "16925.00"
+    },
+    {
+     "id": "pos_00022",
+     "symbol": "ZETA",
+     "quantity": "30",
+     "avg_cost_usd": "90.20",
+     "market_value_usd": "2706.00"
+    }
+   ],
+   "transactions": [
+    {
+     "id": "txn_000201",
+     "date": "2025-02-03",
+     "type": "deposit",
+     "amount_inr": "2102500.00",
+     "fx_rate": "84.1000",
+     "amount_usd": "25000.00",
+     "lrs_ref": "LRS25-000201"
+    },
+    {
+     "id": "txn_000202",
+     "date": "2025-02-10",
+     "type": "buy",
+     "symbol": "ACME",
+     "quantity": "100",
+     "price_usd": "140.00",
+     "gross_usd": "14000.00",
+     "fees_usd": "12.00",
+     "net_usd": "14012.00"
+    },
+    {
+     "id": "txn_000203",
+     "date": "2025-03-18",
+     "type": "buy",
+     "symbol": "ZETA",
+     "quantity": "30",
+     "price_usd": "90.00",
+     "gross_usd": "2700.00",
+     "fees_usd": "6.00",
+     "net_usd": "2706.00"
+    },
+    {
+     "id": "txn_000204",
+     "date": "2025-06-30",
+     "type": "withdrawal",
+     "amount_usd": "1500.00",
+     "destination": "registered bank account"
+    },
+    {
+     "id": "txn_000205",
+     "date": "2025-09-15",
+     "type": "dividend",
+     "symbol": "ACME",
+     "gross_usd": "50.00",
+     "withholding_tax_usd": "12.50",
+     "net_usd": "37.50"
+    }
+   ]
+  },
+  {
+   "id": "cli_0003",
+   "name": "Priya Menon",
+   "kyc": {
+    "id": "kyc_0003",
+    "pan": "ZZZPX3003S",
+    "kyc_status": "verified",
+    "risk_profile": "conservative",
+    "date_of_birth": "1990-08-21",
+    "address": "3 Demo Lane, Chennai",
+    "annual_income_band": "10-25 LPA",
+    "employment": {
+     "employer": "Contoso Analytics",
+     "occupation": "Data analyst"
+    },
+    "bank_account": {
+     "bank": "Example Bank",
+     "account_number": "99900055556666",
+     "ifsc": "EXMP0000003"
+    }
+   },
+   "accounts": [
+    {
+     "id": "acc_0003",
+     "opened": "2025-04-01",
+     "broker_ref": "SMP-0003",
+     "base_currency": "USD"
+    }
+   ],
+   "suitability_reviews": [],
+   "notes": [],
+   "positions_snapshot": [
+    {
+     "id": "pos_00031",
+     "symbol": "GLBX",
+     "quantity": "60",
+     "avg_cost_usd": "41.07",
+     "market_value_usd": "2550.00"
+    }
+   ],
+   "transactions": [
+    {
+     "id": "txn_000301",
+     "date": "2025-04-01",
+     "type": "deposit",
+     "amount_inr": "425000.00",
+     "fx_rate": "85.0000",
+     "amount_usd": "5000.00",
+     "lrs_ref": "LRS25-000301"
+    },
+    {
+     "id": "txn_000302",
+     "date": "2025-04-08",
+     "type": "buy",
+     "symbol": "GLBX",
+     "quantity": "60",
+     "price_usd": "41.00",
+     "gross_usd": "2460.00",
+     "fees_usd": "4.00",
+     "net_usd": "2464.00"
+    }
+   ]
+  }
+ ]
+}
